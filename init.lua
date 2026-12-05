@@ -80,6 +80,7 @@ vim.api.nvim_create_autocmd({
 vim.opt.updatetime = 500
 
 -- For the interactive scientific computing environment backed by Jupyter kernels
+-- ~/.local/share/nvim/venv/bin/pip install cairosvg pnglatex plotly kaleido jupytext ipython jupyterlab nbconvert
 local venv = vim.fn.expand("~/.local/share/nvim/venv")
 
 vim.g.python3_host_prog = venv .. "/bin/python"
