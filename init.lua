@@ -89,6 +89,9 @@ vim.env.PATH = venv .. "/bin:" .. vim.env.PATH
 -- VSCodium-style keybindings
 require("config.keymaps")
 
+-- Clickable / draggable scrollbar on the right edge of file windows
+require("config.scrollbar").setup()
+
 -- https://lazy.folke.io/
 require("config.lazy")
 

@@ -17,7 +17,9 @@ TODO: explain how tf I did this for my future self. remember to explain the pyth
 ├── lazy.lua
 ├── lua
 │   ├── config
-│   │   └── lazy.lua
+│   │   ├── keymaps.lua
+│   │   ├── lazy.lua
+│   │   └── scrollbar.lua
 │   └── plugins
 │       ├── colorscheme.lua
 │       ├── css_colorizer.lua
@@ -35,7 +37,7 @@ TODO: explain how tf I did this for my future self. remember to explain the pyth
 │       └── which_key.lua
 └── README.md
 
-4 directories, 19 files
+4 directories, 21 files
 ```
 
 
