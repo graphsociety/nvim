@@ -86,6 +86,9 @@ local venv = vim.fn.expand("~/.local/share/nvim/venv")
 vim.g.python3_host_prog = venv .. "/bin/python"
 vim.env.PATH = venv .. "/bin:" .. vim.env.PATH
 
+-- VSCodium-style keybindings
+require("config.keymaps")
+
 -- https://lazy.folke.io/
 require("config.lazy")
 
